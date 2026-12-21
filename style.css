@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Trebuchet MS",system-ui,sans-serif;background:#eef4f3;color:#12343b}
+header{display:flex;justify-content:space-between;padding:16px 24px;background:#12343b}
+header a{color:#fff;text-decoration:none}
+main{max-width:1000px;margin:auto;padding:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+article{background:#fff;border-radius:12px;overflow:hidden}
+article img{width:100%;display:block}
+.isi{padding:4px 16px 20px}
+.btn{display:inline-block;border:0;border-radius:6px;padding:10px 18px;background:#c44e2f;color:#fff;font:inherit;text-decoration:none;cursor:pointer}
+.mati,.tolak{background:#66777b}
+form{max-width:460px}
+label{display:block;margin-bottom:14px}
+input,select{display:block;width:100%;margin-top:4px;padding:9px;border:1px solid #9ab;border-radius:6px;font:inherit;background:#fff}
+.pesan{padding:12px;background:#fff;border-left:5px solid #12343b}
+.salah{border-color:#b00020}.ok{border-color:#2a7d46}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:10px;border-bottom:1px solid #dde;text-align:left;vertical-align:top}
+.thumb{width:70px;height:70px;object-fit:cover}
+.aksi{display:flex;gap:6px}
+.keluar{margin-bottom:12px}
